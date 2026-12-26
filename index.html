@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>crossref-check: find out-of-date cross-references in a Word document</title>
+  <meta name="description" content="Shows which cross-references in a Word document are out of date, broken or typed by hand, before you send it. Runs in your browser.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 4h12M2 12h8' stroke='%231d1d1b' stroke-width='1.6'/><path d='M2 8h12' stroke='%23b3261e' stroke-width='2.4'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="name">crossref-check</p>
+      <h1>Check the cross-references in a Word document</h1>
+      <p>Word does not update “see Figure 3” when you move a figure. It waits for the next field update, which may be when someone prints the file. This shows what each reference will say then.</p>
+    </header>
+
+    <div class="open">
+      <label class="choose"><input id="file" type="file" accept=".docx"><span id="choose">Choose a .docx file</span></label>
+      <button id="sample" type="button">or try a sample report</button>
+      <p class="quiet">The file is read on this computer. It is not uploaded or changed.</p>
+    </div>
+
+    <p id="status" role="status"></p>
+    <div id="results"></div>
+  </main>
+  <footer><a href="https://github.com/abhii04/crossref-check">Source and limits</a></footer>
+</body>
+</html>
