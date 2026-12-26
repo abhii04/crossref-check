@@ -1,0 +1,19 @@
+{
+  "name": "crossref-check",
+  "version": "1.0.0",
+  "description": "Shows which cross-references in a Word document are out of date or broken, before you send it",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "abhii04",
+  "repository": "github:abhii04/crossref-check",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "^0.9.8"
+  }
+}
