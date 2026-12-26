@@ -1,0 +1,37 @@
+[
+    {
+        "story":  1,
+        "code":  "REF _Ref249216923 \\h",
+        "result":  "Figure 1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216924 \\h",
+        "result":  null
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216925 \\h",
+        "result":  "3. Second\rSwallowed text. Figure 4"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "3"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "4"
+    },
+    {
+        "story":  5,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "2"
+    }
+]

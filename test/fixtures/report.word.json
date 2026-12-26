@@ -1,0 +1,62 @@
+[
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216909 \\h",
+        "result":  "Figure 2"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216910 \\h",
+        "result":  "Table 1"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "2"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216911 \\h",
+        "result":  "Error! Reference source not found."
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216912 \\h",
+        "result":  "Figure 3"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC",
+        "result":  "3"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Table \\* ARABIC",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Table \\* ARABIC",
+        "result":  "2"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216913 \\h",
+        "result":  "Site survey"
+    },
+    {
+        "story":  1,
+        "code":  "PAGEREF _Ref249216913 \\h",
+        "result":  "1"
+    },
+    {
+        "story":  2,
+        "code":  "REF _Ref249216909 \\h",
+        "result":  "Figure 2"
+    }
+]

@@ -1,0 +1,77 @@
+[
+    {
+        "story":  1,
+        "code":  "REF _Ref249216916 \\w \\h",
+        "result":  "2.1.1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216917 \\h",
+        "result":  "Figure 2-1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216918 \\h",
+        "result":  "Figure 2-2"
+    },
+    {
+        "story":  1,
+        "code":  "STYLEREF 1 \\s",
+        "result":  "2"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC \\s 1",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "STYLEREF 1 \\s",
+        "result":  "2"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC \\s 1",
+        "result":  "2"
+    },
+    {
+        "story":  1,
+        "code":  "STYLEREF 1 \\s",
+        "result":  "3"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC \\s 1",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216919 \\w \\h",
+        "result":  "2.1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216920 \\h",
+        "result":  "Figure 3-1"
+    },
+    {
+        "story":  1,
+        "code":  "STYLEREF 1 \\s",
+        "result":  "0"
+    },
+    {
+        "story":  1,
+        "code":  "SEQ Figure \\* ARABIC \\s 1",
+        "result":  "1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216914 \\h",
+        "result":  "Figure 0-1"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216915 \\w \\h",
+        "result":  "0"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "story":  1,
+        "code":  "REF _Ref249216921 \\w \\h",
+        "result":  "2(b)(i)"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216921 \\n \\h",
+        "result":  "(i)"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216921 \\r \\h",
+        "result":  "(i)"
+    },
+    {
+        "story":  1,
+        "code":  "REF _Ref249216922 \\p \\h",
+        "result":  "above"
+    }
+]
