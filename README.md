@@ -28,7 +28,7 @@ The tests hold that against Word itself. `test/make-fixtures.ps1` builds four do
 - It cannot work out page numbers, "above" and "below", or some relative paragraph numbers. It checks that the target exists and tells you how many it did not predict.
 - Tables of contents and lists of figures are skipped.
 - Typed references are found by matching the text, so a mention of another book's "Figure 3" can be flagged.
-- Outside those four documents it was tried on 28 public theses, reports and templates, without Word to confirm the results.
+- Outside those four documents it was tried on 28 public theses, reports and templates, 19 of them with captions or references, without Word to confirm the results.
 - .docx only. Old .doc files and files with a password have to be saved again first.
 
 ## Working on it

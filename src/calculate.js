@@ -158,7 +158,7 @@ export function calculate({ main, others, styles, lists }) {
   return { newResult, numberOf, findTarget: (field) => findBookmark(parseCode(field.code)) };
 }
 
-export const paragraphAt = (bookmark) =>
+const paragraphAt = (bookmark) =>
   bookmark.paragraph ?? bookmark.story.paragraphs.find((paragraph) => paragraph.begin >= bookmark.begin);
 
 function nextInSequence({ words, switches }, counters, headingsSeen) {
